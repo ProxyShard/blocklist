@@ -67,7 +67,7 @@ tcp_port:1521
 tcp_port:1701
 tcp_port:1723
 tcp_port:2049
-tcp_port:2087
+tcp_port:2082-2087
 tcp_port:2095-2096
 tcp_port:2200-2221
 tcp_port:2326-2338
