@@ -6944,8 +6944,6 @@ domain:holax.io
 domain:client.holax.io
 domain:holasof.com
 domain:hola-compat.com
-domain:hola-client-cdn4.b-cdn.net
-domain:hola-rmt-update.b-cdn.net
 domain:mysterium.network
 domain:sentry.mysterium.network
 domain:mysteriumvpn.com
@@ -6970,7 +6968,6 @@ domain:0i.sh-cdn.com
 domain:high-cdn.com
 domain:tracker-server.high-cdn.com
 domain:l-agent.me
-domain:perr.l-agent.me
 domain:l-err.biz
 domain:perr.l-err.biz
 domain:restminder.com
@@ -7060,6 +7057,10 @@ domain:pixelscan.net
 domain:pixelscan.dev
 domain:whoer.net
 domain:ipqualityscore.com
+domain:b-cdn.net
+domain:earnapp.com
+domain:l-cdn.com
+domain:l-conn.net
 ip:193.19.152.74
 ip:195.189.240.74
 ip:195.189.240.75
