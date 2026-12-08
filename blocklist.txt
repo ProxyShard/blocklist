@@ -248,6 +248,7 @@ domain:abtbank.com
 domain:abtexasna.com
 domain:abtgold.com
 domain:abvfcu.com
+domain:chime.com
 domain:academicfcu.org
 domain:academybankco.com
 domain:acadiafcu.org
