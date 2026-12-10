@@ -6942,8 +6942,6 @@ domain:smartproxy.com
 domain:smartproxy.org
 domain:smartdaili.com
 domain:smartdaili-china.com
-domain:oxylabs.io
-domain:oxylabs.com
 domain:netnut.io
 domain:ntnt.io
 domain:soax.com
