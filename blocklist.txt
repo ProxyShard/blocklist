@@ -7017,6 +7017,8 @@ domain:b-cdn.net
 domain:l-cdn.com
 domain:l-conn.net
 domain:lum-int.io
+domain:3dos.io
+domain:optimai.network
 ip:34.237.199.147
 ip:3.94.40.55
 ip:3.228.36.186
