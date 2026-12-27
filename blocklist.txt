@@ -2418,6 +2418,7 @@ domain:eib.an
 domain:eik.fo
 domain:elanfinancialservices.com
 domain:elcomercio.com.py
+domain:moneyjar.world
 domain:elcosefcu.com
 domain:eldertonbank.com
 domain:eldoradosavingsbank.com
