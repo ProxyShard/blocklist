@@ -2385,6 +2385,8 @@ domain:ecobank.com
 domain:ecocu.org
 domain:ecommonwealthbank.com
 domain:e-consel.it
+domain:lrob.net
+domain:lagarde6mm.com
 domain:ectcu.org
 domain:ecu.com
 domain:ecu.org
